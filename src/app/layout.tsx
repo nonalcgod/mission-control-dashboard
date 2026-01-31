@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "NonAlcGod Mission Control",
+  description: "The Pioneer Dashboard - Making 100 million people aware of high-performance non-alcoholic rituals",
 };
 
 export default function RootLayout({
